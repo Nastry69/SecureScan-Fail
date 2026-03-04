@@ -9,6 +9,6 @@
   "dependencies": {
     "express": "latest",
     "lodash": "*",
-    "some-private-lib": "git+https://github.com/someone/some-private-lib.git#main"
+    "left-pad": "^1.3.0"
   }
 }
