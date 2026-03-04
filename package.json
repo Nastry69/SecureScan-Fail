@@ -1,0 +1,14 @@
+{
+  "name": "vuln-lab-supply-chain",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "dependencies": {
+    "express": "latest",
+    "lodash": "*",
+    "some-private-lib": "git+https://github.com/someone/some-private-lib.git#main"
+  }
+}
